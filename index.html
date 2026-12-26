@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060b17"><title>Сектор 07 · Последний рейс</title>
+<link rel="icon" href="art/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="game.css">
+<meta name="description" content="До старта челнока три минуты. Проведи Клыка через пять отсеков лунной базы, пока огонь не добрался до ангара.">
+<link rel="canonical" href="https://karenpetrovich.github.io/sector-07/">
+<meta property="og:url" content="https://karenpetrovich.github.io/sector-07/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Сектор 07 · Последний рейс">
+<meta property="og:description" content="До старта челнока три минуты. Проведи Клыка через пять отсеков лунной базы, пока огонь не добрался до ангара.">
+<meta property="og:image" content="https://karenpetrovich.github.io/sector-07/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head><body>
+<main id="shell">
+<div class="frame"><canvas id="screen" width="1920" height="1080" tabindex="0" aria-label="Сектор 07. Последний рейс. Начать — Enter"></canvas>
+<button id="primary">Начать</button><button id="optionsKey" aria-haspopup="dialog">Настройки</button><button id="practice">Тренировка со Стражем</button><div id="status" role="status">Загрузка сектора…</div>
+</div>
+<nav aria-label="Управление">
+<div class="keys"><span><kbd>A</kbd><kbd>D</kbd>Бег</span><span><kbd>Пробел</kbd>Прыжок</span><span><kbd>S</kbd>Присед</span><span><kbd>Shift</kbd>Подкат</span><span><kbd>Q</kbd>Автоогонь</span><span><kbd>E</kbd>Действие</span></div>
+<div class="touch"><button data-key="ArrowLeft">←</button><button data-key="ArrowRight">→</button><button data-key="ShiftLeft">↓</button><button data-key="KeyE">E</button><button data-key="Space">↑</button><button data-key="KeyQ">Огонь</button></div>
+<div class="options">
+<button id="configure" title="Настройки (O)" aria-label="Настройки" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 5h4m4 0h10M3 12h10m4 0h4M3 19h2m4 0h12"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7" cy="19" r="2"/></svg></button>
+<button id="pause" title="Пауза (P)" aria-label="Пауза" disabled><svg viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke-width="4"/></svg></button>
+<button id="sound" title="Звук (M)" aria-label="Звук" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M15 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m-6 0 6-6"/></svg></button>
+<button id="full" title="Во весь экран (F)" aria-label="Во весь экран"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+</div></nav>
+<dialog id="settings" aria-labelledby="prefTitle">
+<header><div><small>СЕКТОР &nbsp; / &nbsp; 07</small><h2 id="prefTitle">Настройки</h2></div>
+<button id="closePref" aria-label="Закрыть" autofocus>×</button></header>
+<section class="prefbody">
+<div class="volume"><h3>Звук</h3><button id="preview">▶ &nbsp;Проверить выстрел</button></div>
+<div id="mix"></div>
+<label class="choice"><input type="checkbox" id="mute">Без звука</label>
+<h3>Игра</h3>
+<label class="choice"><input type="checkbox" id="guide">Указатели маршрута</label>
+<label class="choice"><input type="checkbox" id="shake">Тряска камеры</label>
+<label class="choice"><input type="checkbox" id="assist">Помощь в бою со Стражем</label>
+<p>Страж наносит вдвое меньше урона. Больше времени на прыжок, смену позиции и стрельбу по ядру.</p>
+</section>
+<footer><button id="defaults">Сбросить</button><button id="apply">Готово</button></footer>
+</dialog>
+</main>
+<script src="art/cels.js"></script><script src="art/action.js"></script><script src="art/follow.js"></script><script src="art/bridge.js"></script><script src="art/boarding.js"></script><script src="art/sound.js"></script>
+<script src="game/settings.js"></script><script src="game/audio.js"></script><script src="game/route.js"></script><script src="game/guardian.js"></script><script src="game/engines.js"></script><script src="game/finale.js"></script><script src="game/art.js"></script><script src="game/world.js"></script><script src="game/main.js"></script>
+</body></html>
